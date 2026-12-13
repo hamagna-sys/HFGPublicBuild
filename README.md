@@ -5,7 +5,7 @@ Playable preview build of Harry's Flight Game, an arcade flight game for the bro
 **Play:** https://hamagna-sys.github.io/HFGPublicBuild/
 
 Desktop browser with a mouse recommended. Click **Click to fly**, then steer with the mouse.
-W/S throttle, V switches chase/cockpit view, R respawns, Esc pauses.
+W/S throttle, V switches chase/cockpit view, M zooms the minimap, R respawns, Esc pauses.
 
 This repository only contains the compiled build. It is updated from the main game repository
-(build of commit `4a33267`).
+(build of commit `19c6b0c`).
