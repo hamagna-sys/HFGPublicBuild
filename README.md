@@ -8,4 +8,4 @@ Desktop browser with a mouse recommended. Click **Click to fly**, then steer wit
 W/S throttle, V switches chase/cockpit view, R respawns, Esc pauses.
 
 This repository only contains the compiled build. It is updated from the main game repository
-(build of commit `897fa99`).
+(build of commit `4a33267`).
