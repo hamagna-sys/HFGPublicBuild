@@ -8,4 +8,4 @@ Desktop browser with a mouse recommended. Click **Click to fly**, then steer wit
 W/S throttle (at 100%, release and press W again for WEP), B airbrakes, V switches chase/cockpit view, M zooms the minimap, R respawns, Esc pauses.
 
 This repository only contains the compiled build. It is updated from the main game repository
-(build of commit `888ba2a`).
+(build of commit `82363b4`).
