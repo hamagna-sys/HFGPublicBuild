@@ -9,9 +9,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/main-DftleJyZ.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/Instructor-CFXKh3ST.js">
-    <link rel="stylesheet" crossorigin href="./assets/main-BvIcKJgm.css">
+    <script type="module" crossorigin src="./assets/main-Dj800lAT.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/Instructor-BKvJrRWj.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-CQo40Kjt.css">
   </head>
   <body>
     <div id="app"></div>
@@ -65,8 +65,18 @@
             </div>
 
             <div class="roster-toolbar">
-              <div class="era-filter"></div>
-              <div class="plane-sort"></div>
+              <div class="plane-search-wrap">
+                <input type="search" class="plane-search" placeholder="Search name, nation, niche…" aria-label="Search aircraft" autocomplete="off" spellcheck="false" />
+                <button type="button" class="plane-search-clear hidden" aria-label="Clear search" title="Clear search">✕</button>
+              </div>
+              <div class="filter-row">
+                <div class="era-filter"></div>
+                <div class="side-filter"></div>
+              </div>
+              <div class="filter-row">
+                <div class="role-filter"></div>
+              </div>
+              <div class="plane-sort" aria-label="Group aircraft by"></div>
             </div>
 
             <div class="roster-scroll">
